@@ -67,6 +67,8 @@ Ensure the Env Profile XXXXX is load / attached to the triplet.
 With Console, just search for the extension and click Install link. 
 Console will prompt to re-run an analysis.  
 
+![Include extension in Console](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.jakarta.ee/main/Console_INCLUDE.png)
+
 The extension is installed and the installation log, namely update_extensions.txt, reads :   
 	Line 5: com.castsoftware.labs.jakarta.ee.1.0.0
 	Line 19: INF: 2023-02-10 08:57:01: Downloading extension 'com.castsoftware.labs.jakarta.ee.1.0.0'
