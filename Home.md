@@ -30,12 +30,21 @@ How can one notice such a configuration is required ?
 
    
 
-List of supported libraries and classes (partial support) for the last release :    
+List of supported Jakarta packages for the last release :    
 
-| Library name             | namespace or class               | promoted in AIP since V. |
-| -------------------------|:-------------------------------- |:------------------------ |
-| DDDDDDDDDD               | YYYYYYYYYYYYYYYYYYYYYYYYYYYYY    | not yet                  |
+| Jakarta package          | content                                                     | promoted in AIP or JEE Analyzer since V. |
+| -------------------------|:--------------------------------------------------------------------------- |:------------------------ |
+| jakarta.persistence      | Set of 22 parametrization rules, from `Hibernate 4.3-5.1 JPA 2.1` Env. Profile | not yet               |
 
+
+Upside - not yet implemented   
+| Jakarta package          | content                                                     | promoted in AIP or JEE Analyzer since V. |
+| -------------------------|:--------------------------------------------------------------------------- |:------------------------ |
+| jakarta.ejb              | Set of X parametrization rules, from `EJB 3.1+` Env. Profile                | not yet                  |
+| javax.enterprise.inject  | Set of X parametrization rules, from `JEE 7.0` Env. Profile                 | not yet                  |
+| javax.servlet            | Set of X parametrization rules, from `JEE 7.0` Env. Profile                 | not yet                  |
+| javax.faces              | Set of X parametrization rules, from `JSF 2.2` Env. Profile                 | not yet                  |
+| javax.inject             | Set of X parametrization rules, from `Spring Framework 4.x` Env. Profile    | not yet                  |
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
