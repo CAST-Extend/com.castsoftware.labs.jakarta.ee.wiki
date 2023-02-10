@@ -64,7 +64,15 @@ Once registered, this extension is integrated to the normal process of CAST anal
 ## Source preparation and analysis configuration instructions
 
 Ensure the Env Profile XXXXX is load / attached to the triplet.   
-Is it possible with Console at all ?   
+With Console, just search for the extension and click Install link. 
+Console will prompt to re-run an analysis.  
+
+The extension is installed and the installation log, namely update_extensions.txt, reads :   
+	Line 5: com.castsoftware.labs.jakarta.ee.1.0.0
+	Line 19: INF: 2023-02-10 08:57:01: Downloading extension 'com.castsoftware.labs.jakarta.ee.1.0.0'
+	Line 22: Installing com.castsoftware.labs.jakarta.ee at version 1.0.0 to folder C:\ProgramData\CAST\CAST\Extensions.
+	Line 23: INF: 2023-02-10 08:57:02: Extension 'com.castsoftware.labs.jakarta.ee.1.0.0' is downloaded successfully
+This ensure the extension is installed and wll be taken into account for your Jakarta EE application analysis.   
 
 <a name="Analysis"></a>
 ## Analysis processing
