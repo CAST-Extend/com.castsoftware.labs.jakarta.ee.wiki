@@ -1,0 +1,113 @@
+Welcome to the com.castsoftware.labs.jakarta.ee wiki!
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#AIPcompatibility)
+- [Supported DBMS servers](#SupportedDBMS)
+- [Configuration instructions](#Configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#Analysis)
+   - [Checks to be performed upon analysis](#Checks)
+- [What results can you expect?](#expect)
+   - [List of quality rules](#rules)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#Limitations)
+
+<a name="introduction"></a>
+# Introduction 
+This extension provides a set of Environment Profiles to replicate the behavior of standard Java Env Profiles when source code moved to Jakarta EE libraries. 
+
+<a name="situation"></a>
+# In what situation should you install this extension?
+When your JEE application uses Jakarta EE 9.0+ libraries.   
+
+How can one notice such a configuration is required ?
+
+   
+
+List of supported libraries and classes (partial support) for the last release :    
+
+| Library name             | namespace or class               | promoted in AIP since V. |
+| -------------------------|:-------------------------------- |:------------------------ |
+| DDDDDDDDDD               | YYYYYYYYYYYYYYYYYYYYYYYYYYYYY    | not yet                  |
+
+
+<a name="AIPcompatibility"></a>
+# CAST AIP versions compatibility
+
+This extension is compatible with **all AIP versions from 8.3.3** and above, and will be also in future versions.
+
+<a name="SupportedDBMS"></a>
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS 3.0| CSS 4.0| PG on Linux |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+
+
+<a name="Configuration"></a>
+# Configuration instructions
+
+Once registered, this extension is integrated to the normal process of CAST analysis.
+
+<a name="Operation"></a>
+# Operation instructions
+
+<a name="preparation"></a>
+## Source preparation and analysis configuration instructions
+
+Ensure the Env Profile XXXXX is load / attached to the triplet.   
+Is it possible with Console at all ?   
+
+<a name="Analysis"></a>
+## Analysis processing
+
+Analysis will be conducted as usual.
+
+
+<a name="Checks"></a>
+## Checks to be performed upon analysis
+
+As for any analysis, the following checks must be performed in order to ensure correct results:       
+* Check the logs described below:     
+
+parametization rules don't produce any log (too many hit).    
+
+
+<a name="expect"></a>
+# What results can you expect?
+
+Client/Server links corresponding to the methods parametrized will be created towards the DB objects (created by SQL Analzer) if they exist.     
+
+<a name="rules"></a>
+## List of quality rules
+
+none
+
+
+<a name="KnownIssues"></a>
+# Known issues
+
+- none
+
+<a name="Limitations"></a>
+# Limitations and potential enhancements
+
+- annotations are not part of this extension       
+
+
+## Release Notes
+
+## Version 1.0.0 Release Notes
+* Initial publication, after several private tests  
+
+## Version 1.1.0 Release Notes
+* future release, based on feedback of previous ones
+
