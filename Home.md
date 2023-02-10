@@ -72,17 +72,17 @@ Once registered, this extension is integrated to the normal process of CAST anal
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Ensure the Env Profile XXXXX is load / attached to the triplet.   
-With Console, just search for the extension and click Install link. 
-Console will prompt to re-run an analysis.  
+With CMS, use Extension Downloeader, and then Server Manager / Manage extension to choose extension DDDD is loaded / attached to the triplet.   
+With Console, just search for the extension and click `Install` link. (see below screen-shot).  
+Console will prompt you to re-run an analysis.  
 
 ![Include extension in Console](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.jakarta.ee/main/Console_INCLUDE.png)
 
 The extension is installed and the installation log, namely update_extensions.txt, reads :   
-	Line 5: com.castsoftware.labs.jakarta.ee.1.0.0
-	Line 19: INF: 2023-02-10 08:57:01: Downloading extension 'com.castsoftware.labs.jakarta.ee.1.0.0'
-	Line 22: Installing com.castsoftware.labs.jakarta.ee at version 1.0.0 to folder C:\ProgramData\CAST\CAST\Extensions.
-	Line 23: INF: 2023-02-10 08:57:02: Extension 'com.castsoftware.labs.jakarta.ee.1.0.0' is downloaded successfully
+	com.castsoftware.labs.jakarta.ee.1.0.0
+	INF: 2023-02-10 08:57:01: Downloading extension 'com.castsoftware.labs.jakarta.ee.1.0.0'
+	Installing com.castsoftware.labs.jakarta.ee at version 1.0.0 to folder C:\ProgramData\CAST\CAST\Extensions.
+	INF: 2023-02-10 08:57:02: Extension 'com.castsoftware.labs.jakarta.ee.1.0.0' is downloaded successfully
 This ensure the extension is installed and wll be taken into account for your Jakarta EE application analysis.   
 
 <a name="Analysis"></a>
@@ -125,7 +125,7 @@ none
 ## Release Notes
 
 ## Version 1.0.0 Release Notes
-* Initial publication, after several private tests  
+* Initial publication, after installation tests     
 
 ## Version 1.1.0 Release Notes
 * future release, based on feedback of previous ones
